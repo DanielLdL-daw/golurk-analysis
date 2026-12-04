@@ -59,7 +59,7 @@ function addLiked(id){
 function removeReview(id){
 
 
-    
+
     if(reviews.length==1 || reviews[id]==1){reviews.splice(id)};
 
 
