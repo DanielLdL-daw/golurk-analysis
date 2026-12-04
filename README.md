@@ -2,7 +2,8 @@
 ## What's this about?
 A quick and simple competitive/casual analysis of Golurk, nothing more nothing less.
 On top of that some images have been added to show some love to the guy.
-#What's new?
+
+## What's new?
 A way to add reviews and tinker with the to some degree. A small CRUD.
 
 ## My thanks to:
